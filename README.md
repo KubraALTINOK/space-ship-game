@@ -45,7 +45,7 @@ pgzrun main.py
 ```
 ## 📸 Screenshots
 
-![Main Menu](screenshots/menu.png)
+![Main Menu](Screenshots/menu.png)
 
 
 

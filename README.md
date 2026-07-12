@@ -44,9 +44,7 @@ SpaceShipGame/
 pgzrun main.py
 ```
 
-## 📸 Screenshots
 
-(Add gameplay screenshots here.)
 
 ## 🚀 Future Improvements
 

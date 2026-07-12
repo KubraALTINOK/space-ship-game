@@ -43,6 +43,9 @@ SpaceShipGame/
 ```bash
 pgzrun main.py
 ```
+## 📸 Screenshots
+
+![Main Menu](screenshots/menu.png)
 
 
 

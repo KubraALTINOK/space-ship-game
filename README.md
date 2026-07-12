@@ -44,9 +44,13 @@ SpaceShipGame/
 pgzrun main.py
 ```
 ## 📸 Screenshots
-
 ![Main Menu](Screenshots/menu.png)
 
+![Game Play](Screenshots/game_play.png)
+
+![Game Over](Screenshots/game_over.png)
+
+![You Win](Screenshots/win.png)
 
 
 ## 🚀 Future Improvements
